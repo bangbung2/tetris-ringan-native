@@ -56,7 +56,7 @@ public class MainActivity extends Activity {
         root.setBackgroundColor(Color.rgb(11,16,32));
         root.setPadding(dp(10), dp(4), dp(10), dp(6));
         TextView title = new TextView(this);
-        title.setText("TETRIS RINGAN  ·  NATIVE 1.4.1");
+        title.setText("TETRIS RINGAN  ·  NATIVE 1.4.2");
         title.setTextSize(17); title.setTextColor(Color.WHITE);
         title.setTypeface(Typeface.DEFAULT, Typeface.BOLD);
         title.setGravity(Gravity.CENTER); title.setPadding(0, dp(4), 0, dp(4));
