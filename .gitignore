@@ -1,0 +1,17 @@
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+*.apk
+*.aab
+*.zip
+*.jks
+*.keystore
+.env
+.env.*
+!.env.example
+.git_config_helper
+*.log
+tests/classes/

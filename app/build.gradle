@@ -1,0 +1,37 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.tetrisringan.app'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.tetrisringan.app"
+        minSdk 24
+        targetSdk 34
+        versionCode 6
+        versionName "1.4.1"
+    }
+
+    // Native edition does not package the old browser game.
+    sourceSets {
+        main.assets.srcDirs = []
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+        debug {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
